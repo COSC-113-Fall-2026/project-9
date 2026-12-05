@@ -1,14 +1,16 @@
 package project9;
 
-public class Student extends AcademicProfile {
+public class Student {
 
     String course;
     String learningDifficulties;
-
-    public Student(String studentId, String name, String email,
+    String studentId;
+    String name;
+    String email;
+     public Student(String studentId, String name, String email,
                    String course, String learningDifficulties) {
 
-        super(studentId, name, email);
+
 
         this.course = course;
         this.learningDifficulties = learningDifficulties;

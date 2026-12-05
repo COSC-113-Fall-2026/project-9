@@ -2,9 +2,9 @@ package project9;
 
 public class AcademicProfile {
 
-    String studentId;
-    String name;
-    String email;
+    public String studentId;
+    public String name;
+    public String email;
 
     public AcademicProfile(String studentId, String name, String email) {
         this.studentId = studentId;
