@@ -49,7 +49,6 @@ public class Coordinator {
     public void assignTutor(TutoringRequest request, PeerTutor tutor) {
         if (request.getStatus().equals("Pending")) {
             request.setStatus("Assigned");
-            System.out.println("Coordinator assigned Tutor " + tutor.getName() + " to request " + request.getRequestId());
         } else {
             System.out.println("Cannot assign when request is already " + request.getStatus());
         }

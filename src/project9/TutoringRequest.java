@@ -7,17 +7,17 @@ public class TutoringRequest {
     private String status;
     private boolean isGroupSession;
 
-    // Default Constructor
-    public TutoringRequest() {
-        this.requestId = "Unknown";
-        this.studentName = "Unknown";
-        this.courseName = "Unknown";
-        this.status = "Pending";
-        this.isGroupSession = false;
+    //Default Constructors
+    public TutoringRequest(){
+     this.requestId = "Unknown";
+     this.studentName = "Unknown";
+     this.courseName = "Unknown";
+     this.status = "Pending";
+     this.isGroupSession = false;
     }
 
-    // Parameterized Constructor
-    public TutoringRequest(String requestId, String studentName, String courseName, boolean isGroupSession) {
+    // Parameterized constructor
+    public TutoringRequest(String requestId, String studentName, String courseName, boolean isGroupSession){
         this.requestId = requestId;
         this.studentName = studentName;
         this.courseName = courseName;
@@ -25,6 +25,7 @@ public class TutoringRequest {
         this.isGroupSession = isGroupSession;
     }
 
+    //Encapsulation
     // Getters
     public String getRequestId() {
         return requestId;
@@ -46,7 +47,8 @@ public class TutoringRequest {
         return isGroupSession;
     }
 
-    // Setters
+
+    //setters
     public void setRequestId(String requestId) {
         this.requestId = requestId;
     }
@@ -67,8 +69,9 @@ public class TutoringRequest {
         isGroupSession = groupSession;
     }
 
-    // Method
+    //Method
     public void display() {
-        System.out.println("Request ID: " + requestId + ". Student Name: " + studentName + ". Course Name: " + courseName + ". Group: " + isGroupSession + ". Current Status: " + status);
+        System.out.println("Request an ID: " + requestId + ". Student Name: " + studentName + ". Course Name: " + courseName + ". Group: " + isGroupSession + ". Current Status: " + status);
     }
+
 }

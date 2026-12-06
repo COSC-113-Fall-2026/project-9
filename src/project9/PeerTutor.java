@@ -1,13 +1,13 @@
 package project9;
 
-public class PeerTutor extends TutorProfile {
+public abstract class PeerTutor extends TutorProfile {
     private String tutorId;
     private String name;
     private String expertise;
     private String availability;
     private String preferredLocation;
 
-    // Default Constructor
+    //Default Constructor
     public PeerTutor() {
         this.tutorId = "Unknown";
         this.name = "Unknown";
@@ -16,16 +16,16 @@ public class PeerTutor extends TutorProfile {
         this.preferredLocation = "Unknown";
     }
 
-    // Overloaded Constructor
+    //Overloaded Constructor
     public PeerTutor(String tutorId, String name) {
         this.tutorId = tutorId;
         this.name = name;
         this.expertise = "General";
-        this.availability = "To be Announced";
+        this.availability = "To be Announce";
         this.preferredLocation = "Library";
     }
 
-    // Overloaded Constructor Parameterized
+    //Overloaded Constructor Parameterized
     public PeerTutor(String tutorId, String name, String expertise, String availability, String preferredLocation) {
         this.tutorId = tutorId;
         this.name = name;
@@ -34,7 +34,7 @@ public class PeerTutor extends TutorProfile {
         this.preferredLocation = preferredLocation;
     }
 
-    // Override
+    //Override
     @Override
     public boolean acceptRequest(String requestId) {
         if (requestId != null && !requestId.isEmpty()) {
@@ -46,7 +46,7 @@ public class PeerTutor extends TutorProfile {
         }
     }
 
-    // Getters
+    //Getters
     public String getTutorId() {
         return tutorId;
     }
@@ -60,14 +60,14 @@ public class PeerTutor extends TutorProfile {
     }
 
     public String getAvailability() {
-        return availability;
+        return availability = availability;
     }
 
     public String getPreferredLocation() {
         return preferredLocation;
     }
 
-    // Setters
+    //Setters
     public void setTutorId(String tutorId) {
         this.tutorId = tutorId;
     }
@@ -88,8 +88,10 @@ public class PeerTutor extends TutorProfile {
         this.preferredLocation = preferredLocation;
     }
 
-    // Method
-    public void display() {
+    //Method
+    @Override
+    public void display(){
         System.out.println("Tutor ID: " + tutorId + ". Name: " + name + ". Expertise: " + expertise + ".");
     }
+
 }

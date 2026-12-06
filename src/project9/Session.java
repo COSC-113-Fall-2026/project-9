@@ -1,43 +1,58 @@
 package project9;
 
-public class Session extends TutoringSession {
-
+public abstract class Session extends TutoringSession {
     private String sessionId;
     private String studentName;
     private String tutorName;
     private String courseName;
-    private String date;
-    private String time;
+    private String dateTime;
     private String location;
-    private boolean attendance;
     private String topicsCovered;
     private String summary;
+    private String studentFeedback;
+    private boolean attended;
 
-    public Session() {
+    //Default Constructor
+    public Session(){
+        this.sessionId = "Unknown";
+        this.studentName = "Unknown";
+        this.tutorName = "Unknown";
+        this.courseName = "Unknown";
+        this.dateTime = "Unknown";
+        this.location = "Unknown";
+        this.topicsCovered = "";
+        this.summary = "";
+        this.studentFeedback = "";
+        this.attended = false;
     }
 
-    public Session(String sessionId,
-                   String studentName,
-                   String tutorName,
-                   String courseName,
-                   String date,
-                   String time,
-                   String location) {
-
+    //Parameterized Constructor
+    public Session(String sessionId, String studentName, String tutorName, String courseName, String dateTime, String location) {
         this.sessionId = sessionId;
         this.studentName = studentName;
         this.tutorName = tutorName;
         this.courseName = courseName;
-        this.date = date;
-        this.time = time;
+        this.dateTime = dateTime;
         this.location = location;
+        this.attended = false;
+        this.topicsCovered = "";
+        this.summary = "";
+        this.studentFeedback = "";
     }
 
+    //Overriding
     @Override
     public void recordSessionSummary(String summary) {
         this.summary = summary;
+        System.out.println("Session summary is saved successfully");
     }
 
+    public void recordAttendanceAndTopics(boolean attended, String topics) {
+        this.attended = attended;
+        this.topicsCovered = topics;
+    }
+
+    //Getters
     public String getSessionId() {
         return sessionId;
     }
@@ -54,35 +69,64 @@ public class Session extends TutoringSession {
         return courseName;
     }
 
+    public String getDateTime() {
+        return dateTime;
+    }
+
     public String getLocation() {
         return location;
     }
 
-    public String getSummary() {
-        return summary;
-    }
-
-    public String getDate() {
-        return date;
-    }
-
-    public String getTime() {
-        return time;
-    }
-
-    public boolean getAttendance() {
-        return attendance;
+    public boolean isAttended() {
+        return attended;
     }
 
     public String getTopicsCovered() {
         return topicsCovered;
     }
 
-    public void setAttendance(boolean attendance) {
-        this.attendance = attendance;
+    public String getSummary() {
+        return summary;
     }
 
-    public void setTopicsCovered(String topicsCovered) {
-        this.topicsCovered = topicsCovered;
+    public String getStudentFeedback() {
+        return studentFeedback;
     }
+
+
+    //Setters
+    public void setSessionId(String sessionId) {
+        this.sessionId = sessionId;
+    }
+
+    public void setStudentName (String studentName) {
+        this.studentName = studentName;
+    }
+
+    public void setTutorName (String tutorName){
+        this.tutorName = tutorName;
+    }
+
+    public void setCourseName (String courseName) {
+        this.courseName = courseName;
+    }
+
+    public void setDateTime (String dateTime) {
+        this.dateTime = dateTime;
+    }
+
+    public void setLocation(String location) {
+        this.location = location;
+    }
+
+    public void setStudentFeedback(String studentFeedback) {
+        this.studentFeedback = studentFeedback;
+    }
+
+    //Method
+    @Override
+    public void display() {
+        System.out.println("Session ID: " + sessionId + ". Tutor Name: " + tutorName + ". Student Name: " + studentName + ". Course Name: " + courseName + ". Time of date: " + dateTime);
+    }
+
 }
