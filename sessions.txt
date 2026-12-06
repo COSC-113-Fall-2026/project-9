@@ -1,0 +1,2 @@
+SE001 John Kevin COSC113 2026-12-05 14:00 Library false Pending
+SES2 Alex Franklin COSC113 2026-12-08 14:00 Library true Practiced_java_loops

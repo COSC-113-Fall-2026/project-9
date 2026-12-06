@@ -1,0 +1,3 @@
+T001 Franklin Discrete_Structures MWF Library
+T002 Joseph Mathematics TTH Study_Hall
+T003 Sarah C++ Fri Library
